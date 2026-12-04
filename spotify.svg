@@ -15,17 +15,17 @@
 <text x="188" y="198" fill="#B3B3B3" font-family="Arial, sans-serif" font-size="15">Your recent tracks are below.</text>
 <line x1="28" y1="282" x2="772" y2="282" stroke="#303030"/>
 <text x="28" y="313" fill="#B3B3B3" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">LAST 3 TRACKS</text>
-<image href="https://i.scdn.co/image/ab67616d0000b273cb3222f852d114a5fec7212b" xlink:href="https://i.scdn.co/image/ab67616d0000b273cb3222f852d114a5fec7212b" x="28" y="333" width="40" height="40" preserveAspectRatio="xMidYMid slice"/>
-<text x="84" y="350" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="600">Bomber (Super Slowed)</text>
-<text x="84" y="367" fill="#B3B3B3" font-family="Arial, sans-serif" font-size="12">Hardtekk, Lastfragment</text>
-<a href="https://open.spotify.com/track/3wM1Rv3mRTIx6nyK8paOij"><text x="765" y="358" text-anchor="end" fill="#1DB954" font-family="Arial, sans-serif" font-size="12">OPEN ↗</text></a>
-<image href="https://i.scdn.co/image/ab67616d0000b273e0b64c8be3c4e804abcb2696" xlink:href="https://i.scdn.co/image/ab67616d0000b273e0b64c8be3c4e804abcb2696" x="28" y="386" width="40" height="40" preserveAspectRatio="xMidYMid slice"/>
-<text x="84" y="403" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="600">Mask Off</text>
-<text x="84" y="420" fill="#B3B3B3" font-family="Arial, sans-serif" font-size="12">Future</text>
-<a href="https://open.spotify.com/track/0VgkVdmE4gld66l8iyGjgx"><text x="765" y="411" text-anchor="end" fill="#1DB954" font-family="Arial, sans-serif" font-size="12">OPEN ↗</text></a>
-<image href="https://i.scdn.co/image/ab67616d0000b273b868bc52627b90ed648b2092" xlink:href="https://i.scdn.co/image/ab67616d0000b273b868bc52627b90ed648b2092" x="28" y="439" width="40" height="40" preserveAspectRatio="xMidYMid slice"/>
-<text x="84" y="456" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="600">asphyxia</text>
-<text x="84" y="473" fill="#B3B3B3" font-family="Arial, sans-serif" font-size="12">Cö shu Nie</text>
-<a href="https://open.spotify.com/track/3f3FDZajRpcLQGln7OZqdi"><text x="765" y="464" text-anchor="end" fill="#1DB954" font-family="Arial, sans-serif" font-size="12">OPEN ↗</text></a>
+<image href="https://i.scdn.co/image/ab67616d0000b273a4bc09332c8bf159dc4937cb" xlink:href="https://i.scdn.co/image/ab67616d0000b273a4bc09332c8bf159dc4937cb" x="28" y="333" width="40" height="40" preserveAspectRatio="xMidYMid slice"/>
+<text x="84" y="350" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="600">Flower In A Hurricane (feat. Tame Impala, SZA, K</text>
+<text x="84" y="367" fill="#B3B3B3" font-family="Arial, sans-serif" font-size="12">Justice, King Gizzard &amp; The Lizard Wizard, SZA, Tame Impal</text>
+<a href="https://open.spotify.com/track/1bRWSJwUGWCsOih08iFFTV"><text x="765" y="358" text-anchor="end" fill="#1DB954" font-family="Arial, sans-serif" font-size="12">OPEN ↗</text></a>
+<image href="https://i.scdn.co/image/ab67616d0000b2731c69034e7d1227557287f7f4" xlink:href="https://i.scdn.co/image/ab67616d0000b2731c69034e7d1227557287f7f4" x="28" y="386" width="40" height="40" preserveAspectRatio="xMidYMid slice"/>
+<text x="84" y="403" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="600">BALALAIKA</text>
+<text x="84" y="420" fill="#B3B3B3" font-family="Arial, sans-serif" font-size="12">9Lana</text>
+<a href="https://open.spotify.com/track/5jmPdv7WGoWm5KeRM1WIAf"><text x="765" y="411" text-anchor="end" fill="#1DB954" font-family="Arial, sans-serif" font-size="12">OPEN ↗</text></a>
+<image href="https://i.scdn.co/image/ab67616d0000b27322463d6939fec9e17b2a6235" xlink:href="https://i.scdn.co/image/ab67616d0000b27322463d6939fec9e17b2a6235" x="28" y="439" width="40" height="40" preserveAspectRatio="xMidYMid slice"/>
+<text x="84" y="456" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="600">Everybody Wants To Rule The World</text>
+<text x="84" y="473" fill="#B3B3B3" font-family="Arial, sans-serif" font-size="12">Tears For Fears</text>
+<a href="https://open.spotify.com/track/4RvWPyQ5RL0ao9LPZeSouE"><text x="765" y="464" text-anchor="end" fill="#1DB954" font-family="Arial, sans-serif" font-size="12">OPEN ↗</text></a>
 <text x="772" y="496" text-anchor="end" fill="#666666" font-family="Arial, sans-serif" font-size="10">POWERED BY SPOTIFY WEB API</text>
 </svg>
