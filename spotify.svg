@@ -15,17 +15,17 @@
 <text x="188" y="198" fill="#B3B3B3" font-family="Arial, sans-serif" font-size="15">Your recent tracks are below.</text>
 <line x1="28" y1="282" x2="772" y2="282" stroke="#303030"/>
 <text x="28" y="313" fill="#B3B3B3" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">LAST 3 TRACKS</text>
-<image href="https://i.scdn.co/image/ab67616d0000b273053491131955d059d22a97d7" xlink:href="https://i.scdn.co/image/ab67616d0000b273053491131955d059d22a97d7" x="28" y="333" width="40" height="40" preserveAspectRatio="xMidYMid slice"/>
-<text x="84" y="350" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="600">pinKing</text>
-<text x="84" y="367" fill="#B3B3B3" font-family="Arial, sans-serif" font-size="12">HOYO-MiX, Sān-Z</text>
-<a href="https://open.spotify.com/track/472uIrS3p6rytyT5uahR7Q"><text x="765" y="358" text-anchor="end" fill="#1DB954" font-family="Arial, sans-serif" font-size="12">OPEN ↗</text></a>
-<image href="https://i.scdn.co/image/ab67616d0000b27364381fb5ba549f149ae74560" xlink:href="https://i.scdn.co/image/ab67616d0000b27364381fb5ba549f149ae74560" x="28" y="386" width="40" height="40" preserveAspectRatio="xMidYMid slice"/>
-<text x="84" y="403" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="600">FREEDOM</text>
-<text x="84" y="420" fill="#B3B3B3" font-family="Arial, sans-serif" font-size="12">Ado</text>
-<a href="https://open.spotify.com/track/6yx0b2fX0JegQZFsYdLFwl"><text x="765" y="411" text-anchor="end" fill="#1DB954" font-family="Arial, sans-serif" font-size="12">OPEN ↗</text></a>
-<image href="https://i.scdn.co/image/ab67616d0000b273bf97b2acaf967bb8ee7aa2f6" xlink:href="https://i.scdn.co/image/ab67616d0000b273bf97b2acaf967bb8ee7aa2f6" x="28" y="439" width="40" height="40" preserveAspectRatio="xMidYMid slice"/>
-<text x="84" y="456" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="600">Crazy Scary Holy Fantasy</text>
-<text x="84" y="473" fill="#B3B3B3" font-family="Arial, sans-serif" font-size="12">MYTH &amp; ROID</text>
-<a href="https://open.spotify.com/track/5yWFdQALoZ61nTNpJrTzyq"><text x="765" y="464" text-anchor="end" fill="#1DB954" font-family="Arial, sans-serif" font-size="12">OPEN ↗</text></a>
+<image href="https://i.scdn.co/image/ab67616d0000b273bd626097eb1af7ddfeaaeadc" xlink:href="https://i.scdn.co/image/ab67616d0000b273bd626097eb1af7ddfeaaeadc" x="28" y="333" width="40" height="40" preserveAspectRatio="xMidYMid slice"/>
+<text x="84" y="350" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="600">SPECIALZ</text>
+<text x="84" y="367" fill="#B3B3B3" font-family="Arial, sans-serif" font-size="12">King Gnu</text>
+<a href="https://open.spotify.com/track/5oQpH1uuZte4axR411rIlN"><text x="765" y="358" text-anchor="end" fill="#1DB954" font-family="Arial, sans-serif" font-size="12">OPEN ↗</text></a>
+<image href="https://i.scdn.co/image/ab67616d0000b273053491131955d059d22a97d7" xlink:href="https://i.scdn.co/image/ab67616d0000b273053491131955d059d22a97d7" x="28" y="386" width="40" height="40" preserveAspectRatio="xMidYMid slice"/>
+<text x="84" y="403" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="600">pinKing</text>
+<text x="84" y="420" fill="#B3B3B3" font-family="Arial, sans-serif" font-size="12">HOYO-MiX, Sān-Z</text>
+<a href="https://open.spotify.com/track/472uIrS3p6rytyT5uahR7Q"><text x="765" y="411" text-anchor="end" fill="#1DB954" font-family="Arial, sans-serif" font-size="12">OPEN ↗</text></a>
+<image href="https://i.scdn.co/image/ab67616d0000b27364381fb5ba549f149ae74560" xlink:href="https://i.scdn.co/image/ab67616d0000b27364381fb5ba549f149ae74560" x="28" y="439" width="40" height="40" preserveAspectRatio="xMidYMid slice"/>
+<text x="84" y="456" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="600">FREEDOM</text>
+<text x="84" y="473" fill="#B3B3B3" font-family="Arial, sans-serif" font-size="12">Ado</text>
+<a href="https://open.spotify.com/track/6yx0b2fX0JegQZFsYdLFwl"><text x="765" y="464" text-anchor="end" fill="#1DB954" font-family="Arial, sans-serif" font-size="12">OPEN ↗</text></a>
 <text x="772" y="496" text-anchor="end" fill="#666666" font-family="Arial, sans-serif" font-size="10">POWERED BY SPOTIFY WEB API</text>
 </svg>
